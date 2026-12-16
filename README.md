@@ -53,7 +53,7 @@ Python Backend Developer with **2+ years of experience** contributing to web app
 ## Professional Experience
 
 ### Software Developer | Furnigence
-**March 2025 – November 2026**
+**March 2025 – December 2026**
 
 Contributed to backend development and business workflows for ERP and CRM-style applications.
 
