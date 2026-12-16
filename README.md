@@ -50,25 +50,31 @@
 
 ## Featured Projects
 
-### 1. Automated Multi-Platform Posting API
+### 1. CKD Prediction – AI Application
+An AI-focused project for Chronic Kidney Disease (CKD) prediction, shared in this repository as a downloadable ZIP archive. See the project archive for implementation details, setup instructions, and dependencies.
+ 
+**Project files:** [Download CKD-Prediction.zip](https://github.com/Sangeetha2224/Disease-prediction-AI-application/blob/main/CKD-Prediction.zip)  
+**Repository:** [Disease Prediction AI Application](https://github.com/Sangeetha2224/Disease-prediction-AI-application)
+
+### 2. Automated Multi-Platform Posting API
 A FastAPI service that validates messages and processes platform-specific posting workflows independently. Includes automated tests and a GitHub Actions CI workflow.
 
 **Tech:** Python, FastAPI, Pydantic, HTTPX, pytest, GitHub Actions  
 [View source code](https://github.com/Sangeetha2224/automated-multi-platform-posting)
 
-### 2. Employee Attendance Management
+### 3. Employee Attendance Management
 A Django project that accepts employee and punch data from Excel/CSV files, processes attendance records with MySQL, and exports matching, non-matching, and attendance reports.
 
 **Tech:** Python, Django, Pandas, MySQL, Excel processing  
 [View source code](https://github.com/Sangeetha2224/AMA-Projects/tree/main/Employee%20Attendance%20Management)
 
-### 3. Crime Prediction Application
+### 4. Crime Prediction Application
 A Streamlit demo that uses saved preprocessing and machine-learning artifacts to generate a prediction from date/time and location inputs.
 
 **Tech:** Python, Streamlit, Pandas, scikit-learn artifacts  
 [View source code](https://github.com/Sangeetha2224/Crime_Prediction)
 
-### 4. Suganthi Transport Website
+### 5. Suganthi Transport Website
 A business website presenting transport services, fleet information, company details, and contact sections.
 
 **Tech:** HTML, CSS, Bootstrap, JavaScript  
