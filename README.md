@@ -25,7 +25,6 @@
 - Experienced in developing REST APIs, implementing business logic, and working with relational databases.
 - Worked on ERP, CRM, project management, and employee management applications.
 - Interested in backend engineering, API development, database design, and cloud-based applications.
-- Currently strengthening my skills in **FastAPI, Celery, and Redis**.
 
 ### 🛠️ Technical Skills
 
@@ -39,21 +38,23 @@
 ![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=flat)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
 **Databases**
 <br/>
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 
 **Cloud, Deployment & Tools**
 <br/>
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat)
 
-**Currently learning:** Celery · Redis · FastAPI
+**Currently learning:** AI technologies and AI-powered application development.
 
 ### 🚀 Featured Projects
 
